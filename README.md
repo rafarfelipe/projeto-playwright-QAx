@@ -290,8 +290,8 @@ Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICE
 
 **Rafael Felipe**
 
-- LinkedIn: [seu-linkedin](https://www.linkedin.com/in/rafaelrfelipe/)
-- Email: [seu-email](mailto:rafarfelipe91@gmail.com.com)
+- LinkedIn: (https://www.linkedin.com/in/rafaelrfelipe/)
+- Email: (mailto:rafarfelipe91@gmail.com.com)
 
 ---
 
